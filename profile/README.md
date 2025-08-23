@@ -8,6 +8,6 @@ Members of the BIC-ISMRM Executive Committee, website manager, and designated vo
 
 ## Contact
 
-For general questions or requesting access, please contact the current Web Manager, [Yukai Zou](mailto:Y.Zou@soton.ac.uk).
+For general questions or requesting access, please contact the current Web Manager, Yukai Zou, at [bicwebmaster@ismrm.org](mailto:bicwebmaster@ismrm.org).
 
 *Maintained by the Executive Committee of the ISMRM British & Irish Chapter.*
